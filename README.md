@@ -1,5 +1,7 @@
 # Simple C2 Beacon
 
+![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/Tests-50%20passing-brightgreen) ![License](https://img.shields.io/badge/License-MIT-green)
+
 A minimal Command & Control framework — C2 server, beacon agent, and operator
 dashboard — built to make the mechanics of malware communication visible and
 understandable.
@@ -290,15 +292,6 @@ The codebase is intentionally minimal.  Common extension points:
 
 ---
 
-## Learning Objectives
-
-- [ ] Understand the register → poll → execute → result C2 lifecycle
-- [ ] Understand why jitter is critical for evading timing-based detection
-- [ ] Understand the MITRE ATT&CK C2 tactic (TA0011)
-- [ ] Understand how proxy logs, EDR process trees, and IDS signatures catch C2
-- [ ] Understand the difference between this simple beacon and production C2 (Cobalt Strike, Sliver, Havoc)
-- [ ] Understand why HTTPS, domain fronting, and traffic blending make detection harder
-
 ---
 
 ## References
@@ -323,4 +316,3 @@ against systems without explicit written authorisation is a serious crime.
 
 ---
 
-*NullAI Lab — Simple C2 Beacon*
