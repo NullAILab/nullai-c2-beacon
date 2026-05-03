@@ -1,0 +1,53 @@
+MIT License
+
+Copyright (c) 2026 NullAI Lab
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+────────────────────────────────────────────────────────────────────────────
+
+RESPONSIBLE USE GUIDELINES
+
+This software simulates Command and Control (C2) malware communication for
+educational and research purposes.
+
+PERMITTED USE
+  - Running in a fully isolated lab environment (virtual machines with no
+    external network access) that you own and control
+  - Security research and education for understanding C2 detection
+  - Authorised penetration testing engagements with explicit written
+    permission from the system owner
+  - Developing defensive tools, detection rules, and training materials
+
+PROHIBITED USE
+  - Deploying the beacon on any system you do not own
+  - Running the C2 server on infrastructure connected to production networks
+  - Using this software to gain unauthorised access to computer systems
+  - Using this software to exfiltrate data from systems without authorisation
+  - Any activity that violates applicable computer crime laws
+
+LEGAL NOTICE
+  Unauthorised use of command and control software against computer systems
+  is a serious crime worldwide (Computer Fraud and Abuse Act — USA; Computer
+  Misuse Act — UK; and equivalent legislation in other jurisdictions).
+
+  The authors and contributors of this software accept no liability for any
+  misuse.  If you are unsure whether your intended use is lawful and
+  authorised, do not proceed until you have obtained explicit written
+  permission from all relevant parties and consulted legal counsel.

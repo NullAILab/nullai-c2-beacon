@@ -1,0 +1,13 @@
+services:
+  c2-server:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    ports:
+      - "5000:5000"
+    environment:
+      - OPERATOR_TOKEN=changeme    # Change before any real deployment
+      - BEACON_TOKEN=beaconkey     # Change before any real deployment
+      - HOST=0.0.0.0
+      - PORT=5000
+    restart: unless-stopped
